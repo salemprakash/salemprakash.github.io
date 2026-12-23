@@ -1,4 +1,5 @@
 DATA.vasanth = [
+{"k": "vasanth", "d": "2026-12", "t": "Chess competition: cash prize of Rs. 2,000", "p": "Won a cash prize of Rs. 2,000 in the chess competition conducted by VIT Bhopal on December 8, 2026. Received the certificate and cheque from Tamil Nadu's School Education Minister, Rajmohan Arumugam, and VIT University Founder, Dr. G. Viswanathan.", "imgs": [159], "v": "photos/chess-2026.mp4"},
 {"k": "vasanth", "d": "2025-06", "t": "Roll ball district selection: Gold", "p": "Vellore District Level Roll Ball Championship 2025-26, 29 June 2025", "imgs": [146, 122, 121]},
 {"k": "vasanth", "d": "2025-04", "t": "Roll ball: Third place", "p": "Tamilnadu Open State Rollball Championship 2025, Dindigul, 28 and 29 April 2025", "imgs": [123, 145, 144, 124]},
 {"k": "vasanth", "d": "2023-08", "t": "Speed skating medal", "p": "Vellore District speed skating competition, 27 August 2023", "imgs": [129, 128, 127]},
