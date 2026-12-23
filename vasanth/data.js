@@ -6,6 +6,15 @@ DATA.vasanth = [
 {"k": "vasanth", "d": "2023", "t": "State roll ball championship", "p": "10th Mini and 11th Junior and Senior Tamilnadu State Roll Ball Championship 2022-23", "imgs": [126]},
 {"k": "vasanth", "d": "2022-06", "t": "Yoga Maha Utsav, 2022", "p": "International Yoga Day celebration, 19 June 2022", "imgs": [125, 139]}
 ];
+// shows the video under any achievement that has one
+addEventListener('load', () => list('vasanth').forEach((x, i) => {
+  if (!x.v) return;
+  const v = document.createElement('video');
+  v.controls = true; v.playsInline = true; v.preload = 'metadata'; v.src = x.v + '#t=0.1';
+  v.setAttribute('aria-label', 'Video: ' + x.t);
+  v.style.cssText = 'display:block;width:100%;margin-top:18px;border-radius:6px;background:#000';
+  document.querySelectorAll('#vasanth .feat article')[i].lastElementChild.append(v);
+}));
 DATA.album = [
 {"k": "album", "d": "", "t": "Aliyar, 1 January 2021", "p": "", "imgs": [130]},
 {"k": "album", "d": "", "t": "Isha, 3 January 2021", "p": "", "imgs": [131]},
