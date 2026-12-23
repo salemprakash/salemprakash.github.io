@@ -258,6 +258,7 @@ roles: [
 {"t": "Member", "p": "Computer Society of India, ISTE, IAENG"}
 ],
 exam: [
+{"k": "exam", "d": "2026-12", "t": "Indian Examiner, Anna University Ph.D. oral examination", "p": "Panimalar Engineering College, Chennai", "imgs": [160]},
 {"k": "exam", "d": "2026-06", "t": "Board of Studies, School of Quantum Science, Computing and AI", "p": "Rathinam Global (Deemed to be University)", "imgs": [81]},
 {"k": "exam", "d": "2026-01", "t": "Indian Examiner, Anna University Ph.D. oral examination", "p": "Sri Shakthi Institute of Engineering and Technology, Coimbatore", "imgs": [92]},
 {"k": "exam", "d": "2024-01", "t": "Indian Examiner, Anna University Ph.D. oral examination", "p": "Panimalar Engineering College, Chennai", "imgs": [102]}
