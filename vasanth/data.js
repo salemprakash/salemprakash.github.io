@@ -1,0 +1,34 @@
+DATA.vasanth = [
+{"k": "vasanth", "d": "2025-06", "t": "Roll ball district selection: Gold", "p": "Vellore District Level Roll Ball Championship 2025-26, 29 June 2025", "imgs": [146, 122, 121]},
+{"k": "vasanth", "d": "2025-04", "t": "Roll ball: Third place", "p": "Tamilnadu Open State Rollball Championship 2025, Dindigul, 28 and 29 April 2025", "imgs": [123, 145, 144, 124]},
+{"k": "vasanth", "d": "2023-08", "t": "Speed skating medal", "p": "Vellore District speed skating competition, 27 August 2023", "imgs": [129, 128, 127]},
+{"k": "vasanth", "d": "2023", "t": "State roll ball championship", "p": "10th Mini and 11th Junior and Senior Tamilnadu State Roll Ball Championship 2022-23", "imgs": [126]},
+{"k": "vasanth", "d": "2022-06", "t": "Yoga Maha Utsav, 2022", "p": "International Yoga Day celebration, 19 June 2022", "imgs": [125, 139]}
+];
+DATA.album = [
+{"k": "album", "d": "", "t": "Aliyar, 1 January 2021", "p": "", "imgs": [130]},
+{"k": "album", "d": "", "t": "Isha, 3 January 2021", "p": "", "imgs": [131]},
+{"k": "album", "d": "", "t": "1 February 2021", "p": "", "imgs": [132]},
+{"k": "album", "d": "", "t": "7 March 2021", "p": "", "imgs": [133]},
+{"k": "album", "d": "", "t": "11 June 2021", "p": "", "imgs": [134]},
+{"k": "album", "d": "", "t": "9 December 2021", "p": "", "imgs": [135]},
+{"k": "album", "d": "", "t": "Coimbatore, 24 March 2022", "p": "", "imgs": [142]},
+{"k": "album", "d": "", "t": "27 March 2022", "p": "", "imgs": [136]},
+{"k": "album", "d": "", "t": "3 April 2022", "p": "", "imgs": [137]},
+{"k": "album", "d": "", "t": "Kookyland, Coimbatore, 24 April 2022", "p": "", "imgs": [138]},
+{"k": "album", "d": "", "t": "Sunbeam, 11 August 2022", "p": "", "imgs": [140]},
+{"k": "album", "d": "", "t": "Vellore Fort", "p": "", "imgs": [141]},
+{"k": "album", "d": "", "t": "Yelagiri", "p": "", "imgs": [143]},
+{"k": "album", "d": "", "t": "", "p": "", "imgs": [147]},
+{"k": "album", "d": "", "t": "", "p": "", "imgs": [148]},
+{"k": "album", "d": "", "t": "", "p": "", "imgs": [149]},
+{"k": "album", "d": "", "t": "", "p": "", "imgs": [150]},
+{"k": "album", "d": "", "t": "", "p": "", "imgs": [151]},
+{"k": "album", "d": "", "t": "", "p": "", "imgs": [152]},
+{"k": "album", "d": "", "t": "", "p": "", "imgs": [153]},
+{"k": "album", "d": "", "t": "", "p": "", "imgs": [154]},
+{"k": "album", "d": "", "t": "", "p": "", "imgs": [155]},
+{"k": "album", "d": "", "t": "", "p": "", "imgs": [156]},
+{"k": "album", "d": "", "t": "", "p": "", "imgs": [157]},
+{"k": "album", "d": "", "t": "", "p": "", "imgs": [158]}
+];
