@@ -259,8 +259,8 @@ roles: [
 ],
 exam: [
 {"k": "exam", "d": "2026-06", "t": "Board of Studies, School of Quantum Science, Computing and AI", "p": "Rathinam Global (Deemed to be University)", "imgs": [81]},
-{"k": "exam", "d": "2026-01", "t": "Indian Examiner, Anna University Ph.D. oral examination", "p": "Sri Shakthi Institute of Engineering and Technology, Coimbatore", "imgs": [92, 80]},
-{"k": "exam", "d": "2024-01", "t": "Indian Examiner, Anna University Ph.D. oral examination", "p": "Panimalar Engineering College, Chennai", "imgs": [102, 79]}
+{"k": "exam", "d": "2026-01", "t": "Indian Examiner, Anna University Ph.D. oral examination", "p": "Sri Shakthi Institute of Engineering and Technology, Coimbatore", "imgs": [92]},
+{"k": "exam", "d": "2024-01", "t": "Indian Examiner, Anna University Ph.D. oral examination", "p": "Panimalar Engineering College, Chennai", "imgs": [102]}
 ],
 job: [
 {"k": "job", "d": "2022", "t": "VIT Vellore", "from": "2022-07", "to": "", "match": "VIT", "p": "July 2022 to today", "imgs": [8]},
