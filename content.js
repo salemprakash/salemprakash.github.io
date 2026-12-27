@@ -239,7 +239,7 @@ phd: [
 {"k": "phd", "d": "2019-08", "t": "Dr. Subbulakshmi P", "p": "Title: Design of Energy Efficient and Novel Secure Authentication Mechanisms for Cognitive Radio Networks", "imgs": [50]}
 ],
 cert: [
-{"k": "cert", "d": "2024-04", "t": "Data Science Domain Certification", "p": "SWAYAM-NPTEL, IIT Madras", "imgs": [82, 39]},
+{"k": "cert", "d": "2024-04", "t": "Data Science Domain Certification", "p": "SWAYAM-NPTEL, IIT Madras", "imgs": [82]},
 {"k": "cert", "d": "", "t": "Data Scientist with R", "p": "DataCamp", "imgs": [83]},
 {"k": "cert", "d": "", "t": "Executive Data Science", "p": "Johns Hopkins University, Coursera", "imgs": [84]},
 {"k": "cert", "d": "", "t": "Data Science: Foundations using R", "p": "Johns Hopkins University, Coursera", "imgs": [87]},
@@ -247,7 +247,7 @@ cert: [
 {"k": "cert", "d": "", "t": "Statistics for Data Science, and Python for Machine Learning", "p": "Great Learning Academy", "imgs": [86]},
 {"k": "cert", "d": "", "t": "IEEE Senior Membership certificate, 2025", "p": "IEEE", "imgs": [119]},
 {"k": "cert", "d": "", "t": "ACM membership certificate", "p": "Association for Computing Machinery", "imgs": [120]},
-{"k": "cert", "d": "2017-05", "t": "Database Programming with PL/SQL, 60 hours", "p": "Oracle Academy, PSG Institute of Technology and Applied Sciences", "imgs": [54, 107]},
+{"k": "cert", "d": "2017-05", "t": "Database Programming with PL/SQL, 60 hours", "p": "Oracle Academy, PSG Institute of Technology and Applied Sciences", "imgs": [54]},
 {"k": "cert", "d": "2014-10", "t": "Internal Quality Management Systems Auditor", "p": "DNV Business Assurance India, Chennai", "imgs": [55]}
 ],
 roles: [
