@@ -93,15 +93,15 @@ talk: [
 {"k": "talk", "d": "2020-05", "t": "Keynote: Online Course Design, Develop and Deliver for Higher Education", "p": "Panimalar Engineering College, Chennai", "u": "https://www.youtube.com/watch?v=jghZpRwUaJk"},
 {"k": "talk", "d": "2019-12", "t": "Role of Deep Learning in Multidisciplinary Design Optimization", "p": "Karpagam College of Engineering, Coimbatore"},
 {"k": "talk", "d": "2019-11", "t": "Augmented Reality and Deep Learning in Medical Diagnosis", "p": "Karpagam College of Engineering, Coimbatore", "imgs": [69]},
-{"k": "talk", "d": "2018-10", "t": "Deep Drive with Visual Analytics", "p": "Karpagam College of Engineering, Coimbatore", "imgs": [98, 68]}
+{"k": "talk", "d": "2018-10", "t": "Deep Drive with Visual Analytics", "p": "Karpagam College of Engineering, Coimbatore", "imgs": [98]}
 ],
 award: [
-{"k": "award", "d": "2026-02", "t": "NPTEL Discipline Star, Jul-Dec 2025", "p": "Received at IIT Madras", "imgs": [90, 42, 43]},
-{"k": "award", "d": "2025", "t": "Faculty Research Award 2024-25", "p": "From Chancellor Dr. G. Viswanathan, VIT Vellore", "imgs": [89, 44]},
+{"k": "award", "d": "2026-02", "t": "NPTEL Discipline Star, Jul-Dec 2025", "p": "Received at IIT Madras", "imgs": [90, 42]},
+{"k": "award", "d": "2025", "t": "Faculty Research Award 2024-25", "p": "From Chancellor Dr. G. Viswanathan, VIT Vellore", "imgs": [89]},
 {"k": "award", "d": "2024", "t": "Top 2% Scientist, 2023 and 2024 lists", "p": "Stanford University and Elsevier database"},
-{"k": "award", "d": "2023", "t": "Faculty Research Award 2022", "p": "From Chancellor Dr. G. Viswanathan, VIT Vellore", "imgs": [1, 40, 118]},
+{"k": "award", "d": "2023", "t": "Faculty Research Award 2022", "p": "From Chancellor Dr. G. Viswanathan, VIT Vellore", "imgs": [1, 118]},
 {"k": "award", "d": "2022", "t": "NPTEL Discipline Star, Jul-Dec 2022", "p": "NPTEL Swayam", "imgs": [36]},
-{"k": "award", "d": "2021-12", "t": "Mentor Certificate, Database Management System", "p": "NPTEL Swayam", "imgs": [41, 31]},
+{"k": "award", "d": "2021-12", "t": "Mentor Certificate, Database Management System", "p": "NPTEL Swayam", "imgs": [41]},
 {"k": "award", "d": "2021-08", "t": "Elevated to IEEE Senior Member", "p": "IEEE", "imgs": [38]},
 {"k": "award", "d": "2021", "t": "Paper Publication Award and cash prize, 2020-21", "p": "Karpagam College of Engineering, Coimbatore", "imgs": [34]},
 {"k": "award", "d": "2020-01", "t": "Machine Learning Developers Summit Award", "p": "NIMHANS Convention Centre, Bangalore", "imgs": [32, 113]},
@@ -112,11 +112,11 @@ award: [
 {"k": "award", "d": "2018", "t": "Active CSI Member, 2018-19", "p": "CSI Coimbatore Chapter", "imgs": [28, 104]},
 {"k": "award", "d": "2018", "t": "Paper Presenter Award, 2017-18", "p": "Computer Society of India, Kolkata", "imgs": [24, 111]},
 {"k": "award", "d": "2018", "t": "Outstanding Faculty in Engineering, 2017-18", "p": "Venus International Foundation", "imgs": [25]},
-{"k": "award", "d": "2018", "t": "Best Faculty Performer, 2017-18", "p": "Karpagam College of Engineering, Coimbatore", "imgs": [26, 108]},
+{"k": "award", "d": "2018", "t": "Best Faculty Performer, 2017-18", "p": "Karpagam College of Engineering, Coimbatore", "imgs": [108]},
 {"k": "award", "d": "2018", "t": "Partners in Success 2018, Bronze Partner Faculty", "p": "Infosys Campus Connect", "imgs": [27]},
 {"k": "award", "d": "2017", "t": "Best Faculty Performer, 2016-17", "p": "Karpagam College of Engineering, Coimbatore", "imgs": [23]},
 {"k": "award", "d": "2016", "t": "Certificate of Appreciation, 100% result, 2015-16", "p": "Jeppiaar Institute of Technology", "imgs": [21, 37]},
-{"k": "award", "d": "2015", "t": "Certificate of Appreciation, 100% result, 2014-15", "p": "Jeppiaar Institute of Technology", "imgs": [22, 105]},
+{"k": "award", "d": "2015", "t": "Certificate of Appreciation, 100% result, 2014-15", "p": "Jeppiaar Institute of Technology", "imgs": [105]},
 {"k": "award", "d": "2014", "t": "Highest Hosting CSI Event Award, 2013-14", "p": "Computer Society of India, JNTU Hyderabad", "imgs": [20]}
 ],
 attended: [
