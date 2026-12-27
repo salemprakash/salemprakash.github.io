@@ -116,7 +116,7 @@ const scholars=()=>{const L=list('phd');
  $('phd').innerHTML=L.map((x,i)=>`<button data-i="${i}" aria-expanded="${i===sn}" aria-controls="say" aria-label="Details of ${esc(x.t)}"><img src="${esc(src(x)[0])}" alt="${esc(x.t)}"></button>`).join('');detail()};
 const detail=()=>{const x=list('phd')[sn];$('say').innerHTML=x?`<div class="say"><img src="${esc(src(x)[0])}" alt=""><div><b>${esc(x.t)}</b><span>${esc(x.p)}</span><time>Anna University, ${when(x.d)}</time></div></div>`:''};
 $('phd').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;sn=sn===+b.dataset.i?-1:+b.dataset.i;$('phd').querySelectorAll('button').forEach((c,i)=>c.setAttribute('aria-expanded',i===sn));detail();if(sn>=0)$('say').scrollIntoView({block:'nearest'})};
-const HERO=[89,1,118,110,98];let hn=0;
+const HERO=[89,1,118,20,98];let hn=0;
 const hero=()=>{const L=HERO.map(n=>({...DATA.gallery.find(x=>x.imgs[0]===n)||DATA.award.find(x=>x.imgs?.includes(n)),n})),x=L[hn];
  $('hero').innerHTML=`${shot({...x,imgs:[x.n]},0,'one big')}<div class="now"><p aria-live="polite"><b>${esc(x.t)}</b><span>${meta(x)}</span></p><div><button data-h="${(hn+4)%5}" data-w="p">Previous</button><button data-h="${(hn+1)%5}" data-w="n">Next</button></div></div><div class="strip">${L.map((y,i)=>`<button data-h="${i}" data-w="${i}" aria-pressed="${i===hn}" aria-label="Show photo: ${esc(y.t)}"><img src="photos/t${y.n}.webp" alt=""></button>`).join('')}</div>`};
 $('hero').onclick=e=>{const b=e.target.closest('[data-h]');if(b){const w=b.dataset.w;hn=+b.dataset.h;hero();$('hero').querySelector(`[data-w="${w}"]`).focus({preventScroll:true})}};
