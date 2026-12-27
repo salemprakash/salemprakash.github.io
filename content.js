@@ -1,13 +1,13 @@
 // All the content of the site. Photos are listed by number: photos/<number>.webp
 const DATA = {
 paper: [
-{"n": 1, "k": "paper", "d": "2025", "t": "AI in Mental Health: A Review of Technological Advancements and Ethical Issues in Psychiatry", "p": "Issues in Mental Health Nursing", "u": "https://doi.org/10.1080/01612840.2025.2502943", "g": "Health", "a": "U. Poudel, S. Jakhar, P. Mohan, A. Nepal", "ty": "Journal"},
-{"n": 2, "k": "paper", "d": "2024", "t": "An Efficient Ontology-Based Semantic Interoperability Using MSGO-RNN in Cloud Computing", "p": "Journal of Optimization", "u": "https://doi.org/10.1155/2024/4974938", "g": "Cloud", "a": "C. R., J. K., K. B. V., P. Mohan", "ty": "Journal"},
+{"n": 1, "k": "paper", "d": "2025", "t": "AI in Mental Health: A Review of Technological Advancements and Ethical Issues in Psychiatry", "p": "Issues in Mental Health Nursing", "u": "https://doi.org/10.1080/01612840.2025.2502943", "g": "Health", "a": "U. Poudel, S. Jakhar, M. Prakash, A. Nepal", "ty": "Journal"},
+{"n": 2, "k": "paper", "d": "2024", "t": "An Efficient Ontology-Based Semantic Interoperability Using MSGO-RNN in Cloud Computing", "p": "Journal of Optimization", "u": "https://doi.org/10.1155/2024/4974938", "g": "Cloud", "a": "Chithambaramani  R., Jayashree  K., Krishna  B. V., Prakash M.", "ty": "Journal"},
 {"n": 3, "k": "paper", "d": "2024", "t": "A Novel Quantum Chimp Optimization with DNA Sequence Based Multihop Secure Routing Protocol for Wireless Sensor Networks", "p": "Wireless Personal Communications", "u": "https://doi.org/10.1007/s11277-024-11280-3", "g": "Networks", "a": "D. Paulraj, S. Neelakandan, M. Prakash", "ty": "Journal"},
-{"n": 4, "k": "paper", "d": "2024", "t": "TPEMLB: A novel two-phase energy minimized load balancing scheme for WSN data collection with successive convex approximation using mobile sink", "p": "Ain Shams Engineering Journal", "u": "https://doi.org/10.1016/j.asej.2024.102849", "g": "Networks", "a": "P. Mohan, V. A. Rajasekaran, P. Santhanam, K. T. Raja, P. Jayagopal, S. K. M., S. Mallik, H. Qin", "ty": "Journal"},
+{"n": 4, "k": "paper", "d": "2024", "t": "TPEMLB: A novel two-phase energy minimized load balancing scheme for WSN data collection with successive convex approximation using mobile sink", "p": "Ain Shams Engineering Journal", "u": "https://doi.org/10.1016/j.asej.2024.102849", "g": "Networks", "a": "M. Prakash, V. A. Rajasekaran, P. Santhanam, K. T. Raja, P. Jayagopal, S. K. M., S. Mallik, H. Qin", "ty": "Journal"},
 {"n": 5, "k": "paper", "d": "2024", "t": "Provably secure data selective sharing scheme with cloud-based decentralized trust management systems", "p": "Journal of Cloud Computing", "u": "https://doi.org/10.1186/s13677-024-00634-8", "g": "Cloud", "a": "S. Velmurugan, M. Prakash, S. Neelakandan, A. Radhakrishnan", "ty": "Journal"},
-{"n": 6, "k": "paper", "d": "2024", "t": "An Efficient Secure Sharing of Electronic Health Records Using IoT-Based Hyperledger Blockchain", "p": "International Journal of Intelligent Systems", "u": "https://doi.org/10.1155/2024/6995202", "g": "Health", "a": "V. S., P. M., N. S., E. O. Martinson", "ty": "Journal"},
-{"n": 7, "k": "paper", "d": "2024", "t": "A modified generative adversarial networks with Yolov5 for automated forest health diagnosis from aerial imagery and Tabu search algorithm", "p": "Scientific Reports", "u": "https://doi.org/10.1038/s41598-024-54399-w", "g": "Health", "a": "P. Jayagopal, K. Purushothaman Janaki, P. Mohan, U. B. Kondapaneni, J. Periyasamy, S. K. Mathivanan, G. T. Dalu", "ty": "Journal"},
+{"n": 6, "k": "paper", "d": "2024", "t": "An Efficient Secure Sharing of Electronic Health Records Using IoT-Based Hyperledger Blockchain", "p": "International Journal of Intelligent Systems", "u": "https://doi.org/10.1155/2024/6995202", "g": "Health", "a": "Velmurugan S., Prakash M., Neelakandan S., E. O. Martinson", "ty": "Journal"},
+{"n": 7, "k": "paper", "d": "2024", "t": "A modified generative adversarial networks with Yolov5 for automated forest health diagnosis from aerial imagery and Tabu search algorithm", "p": "Scientific Reports", "u": "https://doi.org/10.1038/s41598-024-54399-w", "g": "Health", "a": "P. Jayagopal, K. Purushothaman Janaki, M. Prakash, U. B. Kondapaneni, J. Periyasamy, S. K. Mathivanan, G. T. Dalu", "ty": "Journal"},
 {"n": 8, "k": "paper", "d": "2024", "t": "Secure Internet of medical Things (IoMT) based on ECMQV-MAC authentication protocol and EKMC-SCP blockchain networking", "p": "Information Sciences", "u": "", "g": "Health", "ty": "Journal"},
 {"n": 72, "k": "paper", "d": "2024", "t": "A multi-layer encryption with AES and Twofish encryption algorithm for smart assistant security", "p": "Digital Image Security", "u": "https://doi.org/10.1201/9781003468974", "g": "Data and AI", "ty": "Book chapter"},
 {"n": 9, "k": "paper", "d": "2023", "t": "Reinforcement Learning-Based Multidimensional Perception and Energy Awareness Optimized Link State Routing for Flying Ad-Hoc Networks", "p": "Mobile Networks and Applications", "u": "https://doi.org/10.1007/s11036-023-02255-y", "g": "Networks", "a": "M. Prakash, S. Neelakandan, B. Kim", "ty": "Journal"},
@@ -27,7 +27,7 @@ paper: [
 {"n": 17, "k": "paper", "d": "2022", "t": "Modeling of human action recognition using hyperparameter tuned deep learning model", "p": "Journal of Electronic Imaging", "u": "https://doi.org/10.1117/1.JEI.32.1.011211", "g": "Data and AI", "r": 1, "a": "D. Kumar Jain, X. Liu, S. Neelakandan, M. Prakash", "ty": "Journal"},
 {"n": 18, "k": "paper", "d": "2022", "t": "Robust Deep Learning Empowered Real Time Object Detection for Unmanned Aerial Vehicles based Surveillance Applications", "p": "Journal of Mobile Multimedia", "u": "https://doi.org/10.13052/jmm1550-4646.1925", "g": "Data and AI", "a": "C. P. Ranjith, B. M. Hardas, M. S. K. Mohideen, N. N. Raj, N. R. Robert, P. Mohan", "ty": "Journal"},
 {"n": 19, "k": "paper", "d": "2022", "t": "An Enhanced Localization Approach for Energy Conservation in Wireless Sensor Network with Q Deep Learning Algorithm", "p": "Symmetry", "u": "https://doi.org/10.3390/sym14122515", "g": "Networks", "a": "S. Balachandran Nair Premakumari, P. Mohan, K. Subramanian", "ty": "Journal"},
-{"n": 20, "k": "paper", "d": "2022", "t": "Energy-Efficient Task Scheduling and Resource Allocation for Improving the Performance of a Cloud–Fog Environment", "p": "Symmetry", "u": "https://doi.org/10.3390/sym14112340", "g": "Cloud", "a": "S. V, P. M, M. K. P", "ty": "Journal"},
+{"n": 20, "k": "paper", "d": "2022", "t": "Energy-Efficient Task Scheduling and Resource Allocation for Improving the Performance of a Cloud–Fog Environment", "p": "Symmetry", "u": "https://doi.org/10.3390/sym14112340", "g": "Cloud", "a": "Sindhu V, Prakash M, M. K. P", "ty": "Journal"},
 {"n": 21, "k": "paper", "d": "2022", "t": "Handcrafted Deep-Feature-Based Brain Tumor Detection and Classification Using MRI Images", "p": "Electronics", "u": "https://doi.org/10.3390/electronics11244178", "g": "Health", "a": "P. Mohan, S. Veerappampalayam Easwaramoorthy, N. Subramani, M. Subramanian, S. Meckanzi", "ty": "Journal"},
 {"n": 22, "k": "paper", "d": "2022", "t": "Artificial humming bird with data science enabled stability prediction model for smart grids", "p": "Sustainable Computing: Informatics and Systems", "u": "https://doi.org/10.1016/j.suscom.2022.100821", "g": "Data and AI", "a": "R. S, S. Neelakandan, M. Prakash, B. T. Geetha, S. Mary Rexcy Asha, M. K. Roberts", "ty": "Journal"},
 {"n": 23, "k": "paper", "d": "2022", "t": "Method for measuring supercapacitor’s fundamental inherent parameters using its own self-discharge behavior: A new steps towards sustainable energy", "p": "Sustainable Energy Technologies and Assessments", "u": "https://doi.org/10.1016/j.seta.2022.102760", "g": "Data and AI", "a": "S. Satpathy, A. Padthe, M. Prakash, M. Chandra Trivedi, V. Goyal, B. K. Bhattacharyya", "ty": "Journal"},
@@ -227,16 +227,16 @@ patent: [
 ],
 edu: [
 {"k": "edu", "d": "2014", "t": "Ph.D., Computer Science and Engineering", "p": "JNTU Hyderabad, 2014", "imgs": [3]},
-{"k": "edu", "d": "2007", "t": "M.E., Computer Science and Engineering", "p": "Sathyabama Institute of Science and Technology, 2007", "imgs": [4]},
-{"k": "edu", "d": "2004", "t": "MBA", "p": "Periyar University, Salem, 2004", "imgs": [5]},
-{"k": "edu", "d": "2001", "t": "B.E., Computer Science and Engineering", "p": "University of Madras (K.S. Rangasamy College of Technology), 2001", "imgs": [6]},
-{"k": "edu", "d": "1998", "t": "Diploma, Electrical and Electronics Engineering", "p": "The Salem Polytechnic, 1998", "imgs": [7]}
+{"k": "edu", "d": "2007", "t": "M.E., Computer Science and Engineering", "p": "Sathyabama Institute of Science and Technology, 2005 - 2007", "imgs": [4]},
+{"k": "edu", "d": "2004", "t": "MBA", "p": "Periyar University, Salem, 2002 - 2004", "imgs": [5]},
+{"k": "edu", "d": "2001", "t": "B.E., Computer Science and Engineering", "p": "University of Madras (K.S. Rangasamy College of Technology), 1998 - 2001", "imgs": [6]},
+{"k": "edu", "d": "1998", "t": "Diploma, Electrical and Electronics Engineering", "p": "The Salem Polytechnic, 1995 - 1998", "imgs": [7]}
 ],
 phd: [
-{"k": "phd", "d": "2023-12", "t": "Dr. Sreeja B P", "p": "An Energy Efficient and Secure Localization Approach for Wireless Sensor Networks", "imgs": [53]},
-{"k": "phd", "d": "2023-12", "t": "Dr. Sindhu V", "p": "An Energy Efficient Resource Allocation for Heterogeneous Fog Network", "imgs": [52]},
-{"k": "phd", "d": "2021-12", "t": "Dr. Chithambaramani R", "p": "An Efficient Cloud Interoperability Framework Using I-ANFIS and SG-RNN in Multi Cloud Environment", "imgs": [51]},
-{"k": "phd", "d": "2019-08", "t": "Dr. Subbulakshmi P", "p": "Design of Energy Efficient and Novel Secure Authentication Mechanisms for Cognitive Radio Networks", "imgs": [50]}
+{"k": "phd", "d": "2023-12", "t": "Dr. Sreeja B P", "p": "Title: An Energy Efficient and Secure Localization Approach for Wireless Sensor Networks", "imgs": [53]},
+{"k": "phd", "d": "2023-12", "t": "Dr. Sindhu V", "p": "Title: An Energy Efficient Resource Allocation for Heterogeneous Fog Network", "imgs": [52]},
+{"k": "phd", "d": "2021-12", "t": "Dr. Chithambaramani R", "p": "Title: An Efficient Cloud Interoperability Framework Using I-ANFIS and SG-RNN in Multi Cloud Environment", "imgs": [51]},
+{"k": "phd", "d": "2019-08", "t": "Dr. Subbulakshmi P", "p": "Title: Design of Energy Efficient and Novel Secure Authentication Mechanisms for Cognitive Radio Networks", "imgs": [50]}
 ],
 cert: [
 {"k": "cert", "d": "2024-04", "t": "Data Science Domain Certification", "p": "SWAYAM-NPTEL, IIT Madras", "imgs": [82, 39]},
@@ -272,11 +272,11 @@ job: [
 {"k": "job", "d": "2001", "t": "Mahendra Engineering College", "from": "2001-08", "to": "2005-03", "match": "Mahendra", "p": "August 2001 to March 2005", "imgs": [13]}
 ],
 member: [
-{"k": "member", "d": "", "t": "IEEE", "p": "Senior Member", "imgs": [14]},
-{"k": "member", "d": "", "t": "ACM", "p": "Senior Member", "imgs": [16]},
-{"k": "member", "d": "", "t": "Computer Society of India", "p": "Life Member", "imgs": [17]},
-{"k": "member", "d": "", "t": "ISTE", "p": "Life Member", "imgs": [18]},
-{"k": "member", "d": "", "t": "IAENG", "p": "Life Member", "imgs": [15]}
+{"k": "member", "d": "", "t": "IEEE", "p": "Senior Member - 97205359", "imgs": [14]},
+{"k": "member", "d": "", "t": "ACM", "p": "Senior Member - 6519553", "imgs": [16]},
+{"k": "member", "d": "", "t": "Computer Society of India - I01095669", "p": "Life Member", "imgs": [17]},
+{"k": "member", "d": "", "t": "ISTE", "p": "Life Member - 45497", "imgs": [18]},
+{"k": "member", "d": "", "t": "IAENG", "p": "Life Member - 110924", "imgs": [15]}
 ],
 link: [
 {"k": "link", "d": "", "t": "Web of Science", "p": "Clarivate", "imgs": [45], "u": "https://www.webofscience.com/wos/author/rid/D-9499-2018"},
